@@ -1,0 +1,8 @@
+{
+  "cdnUrls": [
+    "https://raw.githubusercontent.com/WinCache93/servers/main/docs/servers.json",
+    "https://WinCache93.github.io/servers/servers.json",
+    "https://WinCache.gitlab.io/servers/servers.json",
+    "https://servers93.sourceforge.net/servers.json"
+  ]
+}
